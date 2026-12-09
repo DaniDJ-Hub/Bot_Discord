@@ -1,0 +1,5 @@
+# Nunca subir el token ni los datos locales
+.env
+datos.json
+__pycache__/
+.venv/
